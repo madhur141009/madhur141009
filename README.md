@@ -1,110 +1,119 @@
-<!-- 1. EYE-CATCHING HEADER -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=650&lines=Hey+there%2C+I'm+Madhur+Garg+%F0%9F%91%8B;Creative+Web+Developer+%26+Designer;TypeScript%2C+Interactive+UI+%26+3D+Web;Student+Developer+from+Delhi%2C+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+
+  <!-- 1. EYE-CATCHING HEADER -->
+  <a href="https://github.com/madhur141009">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=61AFEF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Madhur+Garg+%F0%9F%91%8B;Student+Developer+%26+Creative+Builder;Crafting+Interactive+Web+UIs+%26+WebGL+Visuals;TypeScript+%7C+JavaScript+%7C+Python" alt="Typing SVG" />
   </a>
+
+  <!-- 2. SOCIAL BADGES ROW -->
+  <p align="center">
+    <a href="https://linkedin.com/in/[YOUR_LINKEDIN_USERNAME]" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="https://twitter.com/[YOUR_X_HANDLE]" target="_blank">
+      <img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
+    </a>
+    <a href="mailto:[YOUR_EMAIL@DOMAIN.COM]" target="_blank">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/madhur141009" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+
 </div>
 
-<!-- 2. SOCIAL BADGES ROW -->
-<div align="center">
-  <a href="https://github.com/madhur141009" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Replace the '#' below with your actual links whenever you want! -->
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter" />
-  </a>
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+---
 
-<br />
+### 👨‍💻 About Me
 
-<!-- 3. ABOUT ME BLURB -->
-## 💫 About Me
-I'm **Madhur Garg**, a passionate **Student Developer** from Delhi, India 🇮🇳 who loves pushing the boundaries of what's possible on the web. From crafting interactive 3D WebGL experiences and micro-interactions in **TypeScript** to building practical school utilities and learning resources in **Python** and **JavaScript**, I learn by building. I frequently team up with my brother and coding partner **[Mayank (@Mayank785)](https://github.com/Mayank785)** to turn cool ideas into real products.
+I am a self-driven **student developer** based in Delhi, India, with a deep focus on **creative web development, interactive 3D/WebGL experiences, and clean application design**. I spend my time exploring modern front-end mechanics in TypeScript, building real-world school and community tools, and learning core programming paradigms. I regularly build and experiment alongside my brother and coding partner, [@Mayank785](https://github.com/Mayank785).
 
 ---
 
-<!-- 4. WHAT I'M WORKING ON / LEARNING -->
-## 🚀 Current Focus
-- 🔭 **Currently working on:** High-craft interactive web experiments like [**Liquid-Silk-WebGL-Gallery**](https://github.com/madhur141009/Liquid-Silk-WebGL-Gallery), [**GPUParticleMorphing**](https://github.com/madhur141009/GPUParticleMorphing), and full-stack brand sites like **TinyNest** & **ShopsFinder**.
-- 🌱 **Currently learning:** Advanced **TypeScript**, 3D Web Graphics (WebGL / Shaders), modern UI/UX animations, and **Python** automation.
-- 🤝 **Code Partner:** Building and shipping projects alongside [**@Mayank785**](https://github.com/Mayank785).
-- 💡 **Philosophy:** Why build boring websites when you can make the web feel alive?
+### 🔭 What I'm Working On & Learning
+
+- 🎨 **Creative Frontend & 3D Web:** Experimenting with GPU-driven animations, canvas mechanics, and interactive UI systems in TypeScript.
+- 🛠️ **Real-World Systems:** Developing clean web software for student and school productivity (management tools, calculators, notes).
+- 🐍 **Python Foundations:** Continuously refining core programming algorithms and automation workflows.
+- 🤝 **Collaboration:** Actively pair-programming with [@Mayank785](https://github.com/Mayank785) on full-stack web concepts.
 
 ---
 
-<!-- 5. TECH STACK -->
-## 💻 Tech Stack
+### 💻 Tech Stack
 
-**Languages**
-<p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+#### **Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Frontend, Graphics & Styling**
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
-  <img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white" alt="WebGL" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-</p>
+#### **Creative Web & UI**
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![Canvas](https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Responsive UI](https://img.shields.io/badge/Responsive_Design-38B2AC?style=flat-square&logo=css3&logoColor=white)
 
-**Tools & Platforms**
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
+#### **Tools & Workflow**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 
 ---
 
-<!-- 6. FEATURED PROJECTS -->
-## 🌟 Featured Projects
+### 🌟 Featured Projects
 
-### 🎨 Interactive UI & 3D Web Experiments
-| Project | Description | Highlights |
+| Project | Description | Tech Stack & Focus |
 | :--- | :--- | :--- |
-| 🌊 **[Liquid-Silk-WebGL-Gallery](https://github.com/madhur141009/Liquid-Silk-WebGL-Gallery)** | An interactive WebGL gallery featuring fluid, silk-like shader transitions. | ⚡ Smooth GPU-accelerated rendering written in **TypeScript**. |
-| ✨ **[GPUParticleMorphing](https://github.com/madhur141009/GPUParticleMorphing)** | Real-time 3D particle system that seamlessly morphs between complex geometries. | 🎯 High-FPS particle physics & custom visual effects. |
-| 🃏 **[Holographic-Foil-3D-Tilt](https://github.com/madhur141009/Holographic-Foil-3D-Tilt)** | Interactive 3D card component with realistic holographic foil reflections. | 🌈 Dynamic cursor-tracked lighting and perspective physics. |
-| 🍱 **[Cursor-TrackingBentoGrid](https://github.com/madhur141009/Cursor-TrackingBentoGrid)** | Modern Bento Grid layout with spotlight hover effects that track cursor movement. | 🖥️ Built for next-gen SaaS & portfolio interfaces. |
-
-### 🛠️ Practical Web Apps & Open Source Learning
-| Project | Description | Highlights |
-| :--- | :--- | :--- |
-| 🏫 **[School_Management_System](https://github.com/madhur141009/School_Management_System)** | A professional web management system designed for school teachers and admins. | 📊 Streamlines school workflows and administrative tasks. |
-| 📚 **[BooksVerse](https://github.com/madhur141009/booksverse)** | A clean, accessible digital library platform that provides free e-books. | 📖 Built with responsive web design for seamless reading. |
-| 🐍 **[PythonFromBeginning](https://github.com/madhur141009/PythonFromBeginning)** | Structured notes and foundational programs for beginners learning Python. | 🧠 Open-source resource to help fellow students start coding. |
-
-*(Plus more cool experiments like **[InfiniteSpatialCanvas](https://github.com/madhur141009/InfiniteSpatialCanvas)**, **[GravityHeroPlayground](https://github.com/madhur141009/GravityHeroPlayground)**, and **[MagneticIsland](https://github.com/madhur141009/MagneticIsland)**!)*
+| 🌌 **[`GPUParticleMorphing`](https://github.com/madhur141009/GPUParticleMorphing)** | High-performance interactive 3D particle morphing simulation rendered with GPU shaders. | **TypeScript • WebGL**<br>Interactive Graphics & Math |
+| 🏫 **[`School_Management_System`](https://github.com/madhur141009/School_Management_System)** | Practical dashboard utility built for teachers and administrators to manage school workflows. | **JavaScript • Web UI**<br>CRUD & Workflow Architecture |
+| 🎯 **[`Cursor-TrackingBentoGrid`](https://github.com/madhur141009/Cursor-TrackingBentoGrid)** | Sleek, modern bento-style UI featuring dynamic physics and reactive cursor hover tracking. | **TypeScript • Modern UI**<br>Component Interaction Design |
+| 🌊 **[`Liquid-Silk-WebGL-Gallery`](https://github.com/madhur141009/Liquid-Silk-WebGL-Gallery)** | Fluid, shader-driven gallery delivering smooth silk distortion effects on visual assets. | **TypeScript • WebGL**<br>Creative Web Development |
+| 📚 **[`PythonFromBeginning`](https://github.com/madhur141009/PythonFromBeginning)** | Open curriculum and documented code notes covering foundational Python concepts. | **Python 3**<br>Algorithmic Foundations |
 
 ---
 
-<!-- 7. GITHUB STATS WIDGETS -->
-## 📊 GitHub Analytics
+### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=madhur141009&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="180" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhur141009&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" height="180" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=madhur141009&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=madhur141009&theme=tokyonight&hide_border=true" width="48%" alt="Streak Stats" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=madhur141009&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<div align="center" style="margin-top: 15px;">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhur141009&layout=compact&theme=tokyonight&hide_border=true" width="55%" alt="Top Languages" />
 </div>
 
 ---
 
-<!-- 8. EDUCATION & ACHIEVEMENTS -->
-## 🏆 Highlights & Journey
+### 🎓 Education & Milestones
+
+- 🏫 **High School Student** — Delhi, India (STEM & Computer Science enthusiast).
+- 📦 **25+ Repositories Built** — Spanning interactive WebGL interfaces, real-world utility websites, and automation scripts.
+- 🤝 **Team Builder** — Active collaborative pair-programming and code reviews with [@Mayank785](https://github.com/Mayank785).
+- 🎯 **Current Objective:** Mastering complex web shaders, modern full-stack architectures, and competitive problem-solving.
+
+---
+
+### 🤝 Connect & Collaborate
+
+I’m always excited to connect with other student builders, creators, and mentors:
+
+- 💡 **Open Collaboration:** Interested in hackathons, creative frontend projects, and web experiments.
+- 🧑‍🏫 **Mentorship & Feedback:** Always eager for code reviews, architectural advice, and suggestions.
+- 📬 **Get in touch:** Reach out on [LinkedIn](https://linkedin.com/in/[YOUR_LINKEDIN_USERNAME]) or shoot an email to **[[YOUR_EMAIL@DOMAIN.COM](mailto:YOUR_EMAIL@DOMAIN.COM)]**.
+
+---
+
+<div align="center">
+
+  <!-- 10. FOOTER -->
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=madhur141009&color=61AFEF&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  </p>
+
+  *"First, solve the problem. Then, write the code."*  
+  <br />
+  <sub>⚡ Built by **Madhur Garg** • Coding partner: **[@Mayank785](https://github.com/Mayank785)**</sub>
+
+</div>
